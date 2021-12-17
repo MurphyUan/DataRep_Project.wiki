@@ -16,6 +16,7 @@ _**node server.js**_<br>
 ***
 
 Great a webpage should now open on your default browser, if not I've done something horribly wrong (hopefully not the case)<br>
-However it should bring you to home page detailing the capabilities of the application and the idea behind the project
+However it should bring you to home page detailing the capabilities of the application and the idea behind the project.<br>
+Once your done being amazed at my awesomeness and my 5 junior degrees in English we can continue and click the button<br>
 
 
